@@ -736,15 +736,15 @@ body.is-open .mobileMenu{display:block;}
   position:absolute;
   z-index:-1;
   pointer-events:none;
+  top:0;
+  height:100%;
+  width:auto;
   max-width:none;
 }
-.work .shape{width:1100px;right:-380px;top:-260px;opacity:.06;transform:rotate(180deg);}
-.pricing .shape{width:1200px;right:-430px;top:-120px;opacity:.16;}
-.cooperation .shape{width:1100px;left:-420px;bottom:-330px;opacity:.13;transform:scaleX(-1);}
-@media (max-width: 640px){
-  .pricing .shape{width:760px;right:-360px;top:-60px;}
-  .cooperation .shape{width:760px;left:-380px;bottom:-200px;}
-}
+/* tvar má rovně useknutý horní a dolní okraj – proto vždy přesně na výšku sekce */
+.work .shape{right:-18%;opacity:.06;transform:rotate(180deg);}
+.pricing .shape{right:-22%;opacity:.16;}
+.cooperation .shape{left:-20%;opacity:.13;transform:scaleX(-1);}
 
 /* ===== RESPONZIVITA ===== */
 @media (max-width: 980px){
