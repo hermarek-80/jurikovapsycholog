@@ -39,25 +39,12 @@
   }
   </script>
 
-  <link rel="preload" href="fonts/lora.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@300;500;700&amp;display=swap">
   <style>
-@font-face{
-  font-family:"Lora";
-  src:url("fonts/lora.woff") format("woff");
-  font-weight:400 700;
-  font-style:normal;
-  font-display:swap;
-}
-@font-face{
-  font-family:"Lora";
-  src:url("fonts/lora-italic.woff") format("woff");
-  font-weight:400 700;
-  font-style:italic;
-  font-display:swap;
-}
-
 :root{
-  --serif:"Lora",Georgia,"Times New Roman",serif;
+  --display:"Alegreya Sans","Trebuchet MS",sans-serif;
   --bg-top:#BF9A84;
   --bg-bottom:#D4C0B0;
 
@@ -279,17 +266,17 @@ body.is-open .mobileMenu{display:block;}
 }
 .photoCard__name{
   margin:0;
-  font-family:var(--serif);
-  font-size:28px;
-  font-weight:600;
-  line-height:1.2;
+  font-family:var(--display);
+  font-size:32px;
+  font-weight:500;
+  line-height:1.05;
 }
 .photoCard__role{
-  margin:4px 0 0;
-  font-family:var(--serif);
-  font-style:italic;
-  font-size:16px;
-  opacity:.92;
+  margin:2px 0 0 2.15em;
+  font-family:var(--display);
+  font-size:32px;
+  font-weight:300;
+  line-height:1.05;
 }
 .photoCard__ctaRow{
   position:absolute;
@@ -334,9 +321,9 @@ body.is-open .mobileMenu{display:block;}
 .arrowBtn img{width:16px;height:16px;object-fit:contain;}
 
 .heroText h2{
-  margin:14px 0 18px;
-  font-family:var(--serif);
-  font-size:34px;
+  margin:14px 0 16px;
+  font-family:var(--display);
+  font-size:38px;
   line-height:1.15;
   color:var(--heading);
   font-weight:650;
@@ -358,10 +345,10 @@ body.is-open .mobileMenu{display:block;}
 }
 .work__title{
   margin:0 0 16px;
-  font-family:var(--serif);
+  font-family:var(--display);
   font-size:32px;
   line-height:1.15;
-  font-weight:600;
+  font-weight:500;
   color:var(--terracotta);
 }
 .work__p{
@@ -393,11 +380,9 @@ body.is-open .mobileMenu{display:block;}
   gap:8px;
 }
 .bubble__num{
-  font-family:var(--serif);
-  font-style:italic;
-  font-size:17px;
-  font-weight:500;
-  line-height:1;
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.04em;
   color:var(--terracotta);
 }
 .bubble__text{
@@ -417,10 +402,10 @@ body.is-open .mobileMenu{display:block;}
 }
 .education__title{
   margin:0 0 30px;
-  font-family:var(--serif);
+  font-family:var(--display);
   font-size:32px;
   line-height:1.15;
-  font-weight:600;
+  font-weight:500;
   color:var(--heading);
 }
 .eduList{
@@ -461,10 +446,8 @@ body.is-open .mobileMenu{display:block;}
 }
 .eduCaption{
   margin:0;
-  font-family:var(--serif);
-  font-style:italic;
-  font-size:15px;
-  opacity:.8;
+  font-size:14px;
+  opacity:.75;
   max-width:420px;
   text-align:right;
 }
@@ -476,10 +459,10 @@ body.is-open .mobileMenu{display:block;}
 }
 .pricing__title{
   margin:0 0 30px;
-  font-family:var(--serif);
+  font-family:var(--display);
   font-size:32px;
   line-height:1.15;
-  font-weight:600;
+  font-weight:500;
   color:var(--wine);
 }
 .priceList{display:grid;gap:16px;}
@@ -504,8 +487,8 @@ body.is-open .mobileMenu{display:block;}
   align-items:center;
   justify-content:center;
   padding:14px 16px;
-  font-family:var(--serif);
-  font-weight:600;
+  font-family:var(--display);
+  font-weight:500;
   font-size:21px;
   color:#FFFFFF;
   text-align:center;
@@ -658,10 +641,10 @@ body.is-open .mobileMenu{display:block;}
 }
 .cooperation h2{
   margin:0 0 18px;
-  font-family:var(--serif);
+  font-family:var(--display);
   font-size:28px;
   line-height:1.2;
-  font-weight:600;
+  font-weight:500;
   color:var(--olive-dark);
 }
 .cooperation p{
@@ -729,6 +712,22 @@ body.is-open .mobileMenu{display:block;}
   border-top:1px solid rgba(255,255,255,.12);
   font-size:13px;
   color:#9E9F8A;
+}
+
+/* ===== ORGANICKÉ TVARY Z VIZUÁLNÍ IDENTITY ===== */
+.work,.pricing,.cooperation{position:relative;overflow:hidden;isolation:isolate;}
+.shape{
+  position:absolute;
+  z-index:-1;
+  pointer-events:none;
+  max-width:none;
+}
+.work .shape{width:1100px;right:-380px;top:-260px;opacity:.06;transform:rotate(180deg);}
+.pricing .shape{width:1200px;right:-430px;top:-120px;opacity:.16;}
+.cooperation .shape{width:1100px;left:-420px;bottom:-330px;opacity:.13;transform:scaleX(-1);}
+@media (max-width: 640px){
+  .pricing .shape{width:760px;right:-360px;top:-60px;}
+  .cooperation .shape{width:760px;left:-380px;bottom:-200px;}
 }
 
 /* ===== RESPONZIVITA ===== */
@@ -835,7 +834,7 @@ body.is-open .mobileMenu{display:block;}
 
             <div class="photoCard__caption">
               <h1 class="photoCard__name">Mgr. Gabriela Juříková</h1>
-              <p class="photoCard__role">Psycholožka · Zlín i online</p>
+              <p class="photoCard__role">psycholog</p>
             </div>
 
             <div class="photoCard__ctaRow">
@@ -878,6 +877,7 @@ body.is-open .mobileMenu{display:block;}
     </section>
 
     <section class="work" id="jak-pracuji">
+      <img class="shape" src="decorative.svg" alt="" aria-hidden="true">
       <div class="container">
         <h2 class="work__title">Jak pracuji</h2>
 
@@ -990,6 +990,7 @@ body.is-open .mobileMenu{display:block;}
     </section>
 
     <section class="pricing" id="cenik">
+      <img class="shape" src="decorative.svg" alt="" aria-hidden="true">
       <div class="container">
         <h2 class="pricing__title">Ceník služeb</h2>
 
@@ -1074,6 +1075,7 @@ body.is-open .mobileMenu{display:block;}
     </section>
 
     <section class="cooperation" id="spoluprace">
+      <img class="shape" src="decorative.svg" alt="" aria-hidden="true">
       <div class="container">
         <div class="cooperation__grid">
 
@@ -1153,7 +1155,7 @@ body.is-open .mobileMenu{display:block;}
 
       </div>
 
-      <div class="footer__bottom">© 2026 Mgr. Gabriela Juříková · psycholožka · Zlín</div>
+      <div class="footer__bottom">© 2026 Mgr. Gabriela Juříková, psycholog, Zlín</div>
     </div>
   </footer>
 

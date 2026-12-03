@@ -10,7 +10,7 @@ Obsah repozitáře (kromě `README.md` a `.nojekyll`) nahrát přes FTP do slož
 
 ## Struktura
 - `index.html` – celý web (HTML, styly i skript v jednom souboru)
-- `fonts/` – písmo Lora (SIL Open Font License), hostované lokálně
+- Písmo nadpisů: Alegreya Sans (zatím z Google Fonts, před spuštěním hostovat lokálně)
 - `*.svg` – logo, ikony, dekorativní pozadí
 - `portrait.*`, `vzdelani.*` – fotky (WebP + JPG záloha)
 - `og-image.jpg` – náhledový obrázek pro sdílení na sociálních sítích
