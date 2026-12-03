@@ -39,12 +39,25 @@
   }
   </script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@300;500;700&amp;display=swap">
+  <link rel="preload" href="fonts/lora.woff" as="font" type="font/woff" crossorigin>
   <style>
+@font-face{
+  font-family:"Lora";
+  src:url("fonts/lora.woff") format("woff");
+  font-weight:400 700;
+  font-style:normal;
+  font-display:swap;
+}
+@font-face{
+  font-family:"Lora";
+  src:url("fonts/lora-italic.woff") format("woff");
+  font-weight:400 700;
+  font-style:italic;
+  font-display:swap;
+}
+
 :root{
-  --display:"Alegreya Sans","Trebuchet MS",sans-serif;
+  --display:"Lora",Georgia,"Times New Roman",serif;
   --bg-top:#BF9A84;
   --bg-bottom:#D4C0B0;
 
@@ -259,24 +272,16 @@ body.is-open .mobileMenu{display:block;}
   position:absolute;
   left:22px;
   right:22px;
-  bottom:84px;
+  bottom:80px;
   z-index:2;
   color:#FFFFFF;
   text-shadow:0 10px 30px rgba(0,0,0,.35);
 }
 .photoCard__name{
   margin:0;
-  font-family:var(--display);
-  font-size:32px;
-  font-weight:500;
-  line-height:1.05;
-}
-.photoCard__role{
-  margin:2px 0 0 2.15em;
-  font-family:var(--display);
-  font-size:32px;
-  font-weight:300;
-  line-height:1.05;
+  font-size:22px;
+  font-weight:650;
+  line-height:1.25;
 }
 .photoCard__ctaRow{
   position:absolute;
@@ -323,7 +328,7 @@ body.is-open .mobileMenu{display:block;}
 .heroText h2{
   margin:14px 0 16px;
   font-family:var(--display);
-  font-size:38px;
+  font-size:34px;
   line-height:1.15;
   color:var(--heading);
   font-weight:650;
@@ -348,7 +353,7 @@ body.is-open .mobileMenu{display:block;}
   font-family:var(--display);
   font-size:32px;
   line-height:1.15;
-  font-weight:500;
+  font-weight:600;
   color:var(--terracotta);
 }
 .work__p{
@@ -405,7 +410,7 @@ body.is-open .mobileMenu{display:block;}
   font-family:var(--display);
   font-size:32px;
   line-height:1.15;
-  font-weight:500;
+  font-weight:600;
   color:var(--heading);
 }
 .eduList{
@@ -462,7 +467,7 @@ body.is-open .mobileMenu{display:block;}
   font-family:var(--display);
   font-size:32px;
   line-height:1.15;
-  font-weight:500;
+  font-weight:600;
   color:var(--wine);
 }
 .priceList{display:grid;gap:16px;}
@@ -488,7 +493,7 @@ body.is-open .mobileMenu{display:block;}
   justify-content:center;
   padding:14px 16px;
   font-family:var(--display);
-  font-weight:500;
+  font-weight:600;
   font-size:21px;
   color:#FFFFFF;
   text-align:center;
@@ -644,7 +649,7 @@ body.is-open .mobileMenu{display:block;}
   font-family:var(--display);
   font-size:28px;
   line-height:1.2;
-  font-weight:500;
+  font-weight:600;
   color:var(--olive-dark);
 }
 .cooperation p{
@@ -834,7 +839,6 @@ body.is-open .mobileMenu{display:block;}
 
             <div class="photoCard__caption">
               <h1 class="photoCard__name">Mgr. Gabriela Juříková</h1>
-              <p class="photoCard__role">psycholog</p>
             </div>
 
             <div class="photoCard__ctaRow">
