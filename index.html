@@ -690,10 +690,13 @@ body.is-open .mobileMenu{display:block;}
 .footer__label{font-size:13px;color:#9E9F8A;}
 .footer__value{font-size:16px;font-weight:500;}
 .footer__value a{
-  border-bottom:1px solid rgba(255,255,255,.25);
-  transition:border-color .2s ease;
+  text-decoration:underline;
+  text-decoration-color:rgba(255,255,255,.35);
+  text-underline-offset:3px;
+  transition:text-decoration-color .2s ease;
 }
-.footer__value a:hover{border-bottom-color:#FFFFFF;}
+.footer__value a:hover{text-decoration-color:#FFFFFF;}
+.footer__value a.mapLink{display:inline-block;}
 .footer__right{
   display:flex;
   flex-direction:column;
@@ -1146,7 +1149,7 @@ body.is-open .mobileMenu{display:block;}
           <div>
             <div class="footer__label">Adresa:</div>
             <div class="footer__value">
-              <a href="https://www.google.com/maps/search/?api=1&amp;query=Kv%C3%ADtkov%C3%A1+4703%2C+760+01+Zl%C3%ADn" target="_blank" rel="noopener">Kvítková&nbsp;4703<br>budova&nbsp;Stinex&nbsp;4.&nbsp;patro,&nbsp;dveře&nbsp;č.&nbsp;421<br>760&nbsp;01&nbsp;Zlín</a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Kv%C3%ADtkov%C3%A1+4703%2C+760+01+Zl%C3%ADn" class="mapLink">Kvítková&nbsp;4703<br>budova&nbsp;Stinex&nbsp;4.&nbsp;patro,&nbsp;dveře&nbsp;č.&nbsp;421<br>760&nbsp;01&nbsp;Zlín</a>
             </div>
           </div>
           <div>
